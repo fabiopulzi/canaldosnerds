@@ -826,6 +826,114 @@
       font-size: .95rem;
     }
 
+    /* ---------- App Android ---------- */
+    .app-banner {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1.05fr 1fr;
+      align-items: center;
+      gap: 12px 28px;
+      padding: 12px 20px 12px 40px;
+      overflow: hidden;
+      border-radius: 18px;
+      border: 1px solid rgba(61, 220, 132, .45);
+      background:
+        radial-gradient(620px 380px at 78% 50%, rgba(61, 220, 132, .2), transparent 70%),
+        radial-gradient(520px 300px at 0% 0%, rgba(255, 180, 0, .13), transparent 65%),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' fill='none' stroke='%233ddc84' stroke-opacity='.12' stroke-width='1.5'%3E%3Cpath d='M0 30h40l15 15h50l10-10h45M0 110h25l20-20h40l20 20h55M60 0v20l15 15v30M120 160v-30l-20-20v-25M30 160v-25l15-15'/%3E%3C/svg%3E"),
+        linear-gradient(120deg, #0d0f14, #06140d);
+      box-shadow: 0 0 34px rgba(61, 220, 132, .2);
+    }
+
+    .app-banner h2::before {
+      content: none;
+    }
+
+    .app-banner h2 {
+      display: block;
+      font-family: var(--fonte-titulo);
+      font-weight: 400;
+      font-size: clamp(1.75rem, 3.6vw, 2.7rem);
+      line-height: 1.08;
+      margin: 14px 0 10px;
+    }
+
+    .app-banner h2 em {
+      font-style: normal;
+      color: var(--verde);
+    }
+
+    .app-banner p {
+      margin: 0 0 14px;
+      color: #c3cddd;
+    }
+
+    .app-lista {
+      list-style: none;
+      margin: 0 0 20px;
+      padding: 0;
+      display: grid;
+      gap: 7px;
+    }
+
+    .app-lista li {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+    }
+
+    .app-lista svg {
+      width: 18px;
+      height: 18px;
+      margin-top: 3px;
+      color: var(--verde);
+      flex: none;
+    }
+
+    .app-banner .app-info {
+      margin: 12px 0 0;
+      font-size: .85rem;
+      color: var(--suave);
+    }
+
+    .app-arte {
+      width: 100%;
+      height: auto;
+    }
+
+    .btn-android {
+      background: linear-gradient(180deg, #8dffbf, var(--verde) 50%, #1fb866);
+      color: #04200f;
+      font-size: 1.08rem;
+      padding: 14px 26px;
+      box-shadow: 0 4px 22px rgba(61, 220, 132, .4), inset 0 1px 0 rgba(255, 255, 255, .5);
+    }
+
+    .btn-android:hover {
+      box-shadow: 0 6px 28px rgba(61, 220, 132, .6), inset 0 1px 0 rgba(255, 255, 255, .5);
+    }
+
+    .app-hash {
+      overflow-wrap: anywhere;
+    }
+
+    @media (max-width: 760px) {
+      .app-banner {
+        grid-template-columns: 1fr;
+        padding: 10px 20px 24px;
+      }
+
+      .app-arte {
+        order: -1;
+        max-width: 420px;
+        margin: 0 auto;
+      }
+
+      .btn-android {
+        width: 100%;
+      }
+    }
+
     .btn-contorno {
       background: transparent;
       color: var(--ouro-claro);
@@ -1768,6 +1876,53 @@
             <use href="#i-pasta" />
           </svg> Abrir pasta</a>
       </div>
+    </section>
+
+    <section id="app">
+      <div class="app-banner">
+        <div>
+          <span class="selo"><svg aria-hidden="true">
+              <use href="#i-check" />
+            </svg> App oficial</span>
+          <h2>O Canal dos Nerds agora no seu <em>Android</em></h2>
+          <p>Tudo do canal em um só lugar, direto no seu celular:</p>
+          <ul class="app-lista">
+            <li><svg aria-hidden="true">
+                <use href="#i-check" />
+              </svg> Vídeos, Shorts e lives do canal</li>
+            <li><svg aria-hidden="true">
+                <use href="#i-check" />
+              </svg> Aviso no celular quando sair vídeo novo</li>
+            <li><svg aria-hidden="true">
+                <use href="#i-check" />
+              </svg> Projetos do site e parceiros do canal</li>
+            <li><svg aria-hidden="true">
+                <use href="#i-check" />
+              </svg> Favoritos e lista para ver mais tarde</li>
+          </ul>
+          <a class="btn btn-android" href="app/CanalDosNerds-1.0.1.apk" download><svg aria-hidden="true">
+              <use href="#i-down" />
+            </svg> Baixar o app (APK)</a>
+          <p class="app-info">Versão 1.0.1 · 2,9 MB · Android 8.0 ou mais novo</p>
+        </div>
+        <img class="app-arte" src="assets/app-android.webp" width="1230" height="1035" loading="lazy"
+          alt="Mascote do Canal dos Nerds saindo da tela de um celular, ao lado do robô do Android usando óculos">
+      </div>
+
+      <details class="ajuda">
+        <summary>Como instalar o app no Android</summary>
+        <p>O app é baixado direto deste site, e não pela Play Store. Por isso o Android pede uma autorização na primeira
+          vez:</p>
+        <ol>
+          <li>Abra esta página no celular e toque em <strong>Baixar o app (APK)</strong>.</li>
+          <li>Quando terminar, toque no arquivo baixado para abrir.</li>
+          <li>Se o Android avisar que o navegador não pode instalar apps, toque em <strong>Configurações</strong>, ative
+            <strong>Permitir desta fonte</strong> e volte.</li>
+          <li>Toque em <strong>Instalar</strong>. Depois, você pode desativar essa permissão de novo.</li>
+        </ol>
+        <p>Para conferir se o arquivo é o original, compare o SHA-256:<br>
+          <code class="app-hash">aa4c6ad004c2d7152f056ca3d80b7ad4cb9fccf05b0fcd6ee12c9193bba8f351</code></p>
+      </details>
     </section>
 
     <section id="videos">

@@ -84,3 +84,10 @@ Os parceiros ficam na lista `parceiros`, no fim do `index.html`. Cada bloco tem:
 - `url`: link do parceiro;
 - `videos`: lista com o `id` (o que vem depois de `v=` no link do YouTube) e o `titulo` de cada vídeo.
   Com mais de um vídeo, o card mostra um carrossel com setas.
+
+## App Android
+
+O APK fica em `app/` e o banner fica na seção `#app` do `index.html`. Para publicar uma versão nova:
+
+1. Copie o novo `.apk` para `app/` e apague o antigo.
+2. Na seção `#app`, atualize o link do botão, a versão, o tamanho e o SHA-256 (`shasum -a 256 app/ARQUIVO.apk`).
